@@ -5,4 +5,8 @@ GoAuth2 is a complete standalone Oauth2 Server written in Golang and licensed un
 It is under development now and will be in beta soon.
 This wiki will contain all documentation for the server.
 
+Features:
+Dependency Injection to lower memory footprint.
+
+
 
