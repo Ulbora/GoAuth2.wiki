@@ -2,7 +2,7 @@ Welcome to the GoAuth2 wiki!
 
 GoAuth2 is a complete standalone Oauth2 Server written in Golang and licensed under the GPL V3 license.
 
-It is under development now and will in beta soon.
+It is under development now and will be in beta soon.
 This wiki will contain all documentation for the server.
 
 
