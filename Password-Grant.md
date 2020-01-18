@@ -2,6 +2,7 @@
 ### _Used in mobile apps with built in login screens_
 
 1. Get Token
+   * Using default credentials of GoAuth2Users
 ```
 Method: POST
 
