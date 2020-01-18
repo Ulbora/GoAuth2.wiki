@@ -30,4 +30,5 @@ The default database for GoAuth2 is MySql.
     * Password = admin
 
 ### Run GoAuth2
-1. Run the main binary file on your platform
+1. Run ./start.sh on a Linux platform to start GoAuth2
+   * On other platform, copy the content of start.sh and modify it for your platform
