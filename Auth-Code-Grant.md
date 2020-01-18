@@ -1,5 +1,5 @@
 # Authorization Code Grant Type
-### Used for web applications and websites
+### _Used for web applications and websites_
 
 1. Authorization
 ```
