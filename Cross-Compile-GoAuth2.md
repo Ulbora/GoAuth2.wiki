@@ -1,4 +1,4 @@
-# Cross Compiling GoAuth2
+# Cross Compiling GoAuth2 Go Application
 
 **Command**: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main *.go
 
