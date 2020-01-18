@@ -12,6 +12,11 @@ The default database for GoAuth2 is MySql.
    * static folder
 
 ### Set Environment Variables
+#### Database Variables
+* GOAUTH2_HOST (database host)
+* GOAUTH2_USER (database username)
+* GOAUTH2_PASSWORD (database password)
+* GOAUTH2_DATABASE (database name)
 
 ### Run GoAuth2
 1. Run the main binary file on your platform
