@@ -14,13 +14,13 @@ The default database for GoAuth2 is MySql.
 ### Set Environment Variables
 #### Database Variables
 * GOAUTH2_HOST (database host URL)
-   * When not set, defaults to: localhost:3306
+   * when not set, defaults to: localhost:3306
 * GOAUTH2_USER (database username)
-   * When not set, defaults to: admin
+   * when not set, defaults to: admin
 * GOAUTH2_PASSWORD (database password)
-  * When not set, defaults to: admin
+  * when not set, defaults to: admin
 * GOAUTH2_DATABASE (database name)
-  * When not set, defaults to: go_auth2
+  * when not set, defaults to: go_auth2
 * AUTHENTICATION_SERVICE (Authentication server URL: default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
     * When not set, defaults to: http://localhost:3001/rs/user/login 
 
