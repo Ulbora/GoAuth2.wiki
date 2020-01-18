@@ -4,7 +4,7 @@ GoAuth2 is a complete standalone Oauth2 Server written in Golang and licensed un
 
 Current Version: **v0.0.2 Beta**
 
-
+[About GoAuth2](https://github.com/Ulbora/GoAuth2/wiki/About)
 
 
 
