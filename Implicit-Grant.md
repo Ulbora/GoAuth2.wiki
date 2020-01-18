@@ -4,6 +4,7 @@
 1. Authorize
 ```
 Method: GET
+
 http://localhost:3000/oauth/authorize?response_type=token&client_id=10&redirect_uri=http://www.google.com&scope=read&state=xyz
 ```
 `
