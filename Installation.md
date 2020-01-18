@@ -18,6 +18,7 @@ The default database for GoAuth2 is MySql.
 * GOAUTH2_PASSWORD (database password)
 * GOAUTH2_DATABASE (database name)
 * AUTHENTICATION_SERVICE (Authentication server URL: default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
+    * When not set, defaults to: http://localhost:3001/rs/user/login 
 
 ### Start Authentication Service ([GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
 1. Run the GoAuth2Users Service
