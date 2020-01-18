@@ -31,4 +31,4 @@ The default database for GoAuth2 is MySql.
 
 ### Run GoAuth2
 1. Run ./start.sh to start GoAuth2 on a Linux platform
-   * On other platform, copy the content of start.sh and modify it for your platform
+   * On other platforms, copy the content of start.sh and modify it for your platform
