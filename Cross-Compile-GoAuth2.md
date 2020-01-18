@@ -1,6 +1,8 @@
 # Cross Compiling GoAuth2
 
-Command: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main *.go
+**Command**: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main *.go
+
+**Example**: env GOOS=windows GOARCH=amd64 go build -o main *.go
 
 | GOOS - Target Operating System        | GOARCH - Target Platform  |
 | ------------- |:-------------:| 
@@ -23,11 +25,14 @@ Command: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main 
 | linux | mipsle      | 
 | linux | mips64      | 
 | linux | mips64le      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
-| dragonfly | amd64      | 
+| netbsd | 386      | 
+| netbsd | amd64      | 
+| netbsd | arm      | 
+| openbsd | 386      | 
+| openbsd | amd64      | 
+| openbsd | arm      | 
+| plan9 | 386      | 
+| plan9 | amd64      | 
+| solaris | amd64      | 
+| windows | 386      | 
+| windows | amd64      | 
