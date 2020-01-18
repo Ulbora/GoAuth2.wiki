@@ -19,5 +19,10 @@ The default database for GoAuth2 is MySql.
 * GOAUTH2_DATABASE (database name)
 * AUTHENTICATION_SERVICE (Authentication server URL: default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
 
+### Start Authentication Service ([GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
+* Run the GoAuth2Users
+* Username = admin
+* Password = admin
+
 ### Run GoAuth2
 1. Run the main binary file on your platform
