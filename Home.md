@@ -8,6 +8,8 @@ Current Version: **v0.0.2 Beta**
 
 [Grant Types](https://github.com/Ulbora/GoAuth2/wiki/Grant-Types)
 
+[Installation](https://github.com/Ulbora/GoAuth2/wiki/Installation)
+
 
 
 
