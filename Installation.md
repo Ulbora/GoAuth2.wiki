@@ -1,1 +1,7 @@
 # Installing GoAuth2
+
+### Install Database
+The default database for GoAuth2 is MySql.
+1. Download the go_auth2.sql file [here](https://github.com/Ulbora/GoAuth2/tree/master/scripts/mysql)
+2. Run the go_auth2.sql file on a MySql Server
+3. 
