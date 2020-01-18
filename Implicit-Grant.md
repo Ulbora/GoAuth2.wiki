@@ -1,4 +1,5 @@
 # Implicit Grant Type
+### Used for JavaScript Mobile Apps
 
 1. Authorize
 ```
