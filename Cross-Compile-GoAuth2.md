@@ -2,6 +2,12 @@
 
 Command: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main *.go
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 ### GOOS - Target Operating System  
 android
 
