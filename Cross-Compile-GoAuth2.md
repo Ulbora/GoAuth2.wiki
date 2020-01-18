@@ -4,8 +4,11 @@ Command: env GOOS=**target-OS** GOARCH=**target-architecture** go build -o main 
 
 ### GOOS - Target Operating System  
 android
+
 darwin	
+
 darwin	
+
 darwin	
 darwin	
 dragonfly	
