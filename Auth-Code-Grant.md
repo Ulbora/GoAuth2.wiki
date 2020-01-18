@@ -13,7 +13,7 @@ http://localhost:3000/oauth/authorize?response_type=code&client_id=10&redirect_u
 ```
 https://www.google.com/?code=HRbMni0f2507ZkyFWlTUYhjN&state=xyz
 ```
-5. Get Token (using code return in step 4)
+5. Get Token (using code returned in step 4)
 ```
 Method: POST
 http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&grant_type=authorization_code&code=HRbMni0f2507ZkyFWlTUYhjN&redirect_uri=http://www.google.com
@@ -27,7 +27,7 @@ http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtU
     "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJjb2RlIiwiYXVkIjoiR29BdXRoMi5jb20iLCJleHAiOjE1Nzk0MjIxNTMsImlhdCI6MTU3OTM4NjE1M30sInRva2VuVHlwZSI6InJlZnJlc2giLCJ1c2VySWQiOiJlaHFtciIsImNsaWVudElkIjoxMCwiZ3JhbnQiOiJjb2RlIn0.rE12HV9-2wXVerIQ4JU0U_60mt8_E6B0x15vOQaymaw"
 }
 ```
-7. Get Refresh Token (Using refresh token return in step 6)
+7. Get Refresh Token (Using refresh token returned in step 6)
 ```
 Method: Post 
 
