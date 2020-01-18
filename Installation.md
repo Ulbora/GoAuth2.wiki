@@ -8,3 +8,4 @@ The default database for GoAuth2 is MySql.
 4. Copy the following to where you want to run GoAuth2
    * main file
    * static folder
+5. Run the main binary file on your platform
