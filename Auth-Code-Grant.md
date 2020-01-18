@@ -11,7 +11,7 @@ http://localhost:3000/oauth/authorize?response_type=code&client_id=10&redirect_u
 3. Click Authorize
 4. Response
 ```
-https://www.google.com/?code=HRbMni0f2507ZkyFWlTUYhjN&state=xyz
+https://www.google.com/?code=**HRbMni0f2507ZkyFWlTUYhjN**&state=xyz
 
 Copy code HRbMni0f2507ZkyFWlTUYhjN to step 5
 ```
