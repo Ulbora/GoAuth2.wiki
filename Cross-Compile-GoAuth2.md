@@ -4,7 +4,7 @@
 
 **Example**: env GOOS=windows GOARCH=amd64 go build -o main.exe *.go
 
-**Example**: env GOOS=windows GOARCH=amd64 go build -o main *.go
+**Example**: env GOOS=linux GOARCH=amd64 go build -o main *.go
 
 | GOOS - Target Operating System        | GOARCH - Target Platform  |
 | ------------- |:-------------:| 
