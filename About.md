@@ -9,6 +9,7 @@ A complete standalone Oauth2 Server RFC 6749 implementation written in Golang an
 * Compressed Enhanced JWT token that lets users control access to REST endpoints down to the user level
 * Uses MySql database (others possible)
 * Works with Any Authentication Service (default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users))
+* Can be compiled to run on any platform 
 
 
 
