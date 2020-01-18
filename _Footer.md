@@ -1,0 +1,1 @@
+GoAuth2 is maintained by [Ulbora Labs LLC](http://www.ulboralabs.com/)
