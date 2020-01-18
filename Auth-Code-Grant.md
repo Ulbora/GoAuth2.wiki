@@ -29,7 +29,7 @@ http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtU
     "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJjb2RlIiwiYXVkIjoiR29BdXRoMi5jb20iLCJleHAiOjE1Nzk0MjIxNTMsImlhdCI6MTU3OTM4NjE1M30sInRva2VuVHlwZSI6InJlZnJlc2giLCJ1c2VySWQiOiJlaHFtciIsImNsaWVudElkIjoxMCwiZ3JhbnQiOiJjb2RlIn0.rE12HV9-2wXVerIQ4JU0U_60mt8_E6B0x15vOQaymaw"
 }
 ```
-7. Get Refresh Token (Using refreshToken return in step 6)
+7. Get Refresh Token (Using refresh token return in step 6)
 ```
 Method: Post 
 
