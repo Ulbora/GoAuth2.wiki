@@ -26,7 +26,14 @@ grant_type=password&client_id=10&username=admin&password=admin
 3. Get Refresh Token
    * Using refresh token from step 2
 ```
-http://localhost:3000/oauth/token?grant_type=refresh_token&client_id=10&refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJwYXNzd29yZCIsImF1ZCI6IkdvQXV0aDIuY29tIiwiZXhwIjoxNTc5NDI0OTg0LCJpYXQiOjE1NzkzODg5ODR9LCJ0b2tlblR5cGUiOiJyZWZyZXNoIiwidXNlcklkIjoiZWhxbXIiLCJjbGllbnRJZCI6MTAsImdyYW50IjoicGFzc3dvcmQifQ.hPKio9Jh-G2mcFv-7H4bBGbtM4mmDzV1u-sw1hZEoyI
+Method: POST
+
+URL --- http://localhost:3000/oauth/token
+
+Header ---  Content-Type: application/x-www-form-urlencoded
+
+Body:
+grant_type=refresh_token&client_id=10&refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJwYXNzd29yZCIsImF1ZCI6IkdvQXV0aDIuY29tIiwiZXhwIjoxNTc5NDI0OTg0LCJpYXQiOjE1NzkzODg5ODR9LCJ0b2tlblR5cGUiOiJyZWZyZXNoIiwidXNlcklkIjoiZWhxbXIiLCJjbGllbnRJZCI6MTAsImdyYW50IjoicGFzc3dvcmQifQ.hPKio9Jh-G2mcFv-7H4bBGbtM4mmDzV1u-sw1hZEoyI
 ```
 4. Response
 ```
