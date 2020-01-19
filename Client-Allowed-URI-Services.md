@@ -156,3 +156,44 @@ Response:
 ```
 ---
 
+
+
+### Get Allowed URI List by Client
+```
+Method: GET
+
+URL: http://localhost:3000/rs/clientAllowedUri/list/101
+
+101 = clientId
+
+```
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+
+```
+
+Response:
+```
+[
+    {
+        "id": 1487,
+        "uri": "/ulbora/rs/client/add",
+        "clientId": 101
+    },
+    {
+        "id": 1521,
+        "uri": "/ulbora/rs/client/update",
+        "clientId": 101
+    }
+]
+```
+---
+
+
+
