@@ -4,12 +4,14 @@
 The default database for GoAuth2 is MySql.
 1. Download the go_auth2.sql file [here](https://github.com/Ulbora/GoAuth2/tree/master/scripts/mysql)
 2. Run the go_auth2.sql file on a MySql Server
-
+---
 ### Compile GoAuth2
 1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2/wiki/Cross-Compile-GoAuth2)
 2. Copy the following to where you want to run GoAuth2
    * main file
    * static folder
+
+---
 
 ### Set Environment Variables
 #### Database Variables
@@ -24,12 +26,13 @@ The default database for GoAuth2 is MySql.
 #### Authentication Server Variable
 * AUTHENTICATION_SERVICE (Authentication server URL: default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
     * When not set, defaults to: http://localhost:3001/rs/user/login 
+---
 
 ### Start Authentication Service ([GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
 1. Run the GoAuth2Users Service
     * Username = admin
     * Password = admin
-
+---
 ### Run GoAuth2
 1. Run ./start.sh to start GoAuth2 on a Linux platform
    * On other platforms, copy the content of start.sh and modify it for your platform
