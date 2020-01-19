@@ -10,3 +10,4 @@
 ### [REST Services](https://github.com/Ulbora/GoAuth2/wiki/REST-Services)
 * #### [Client](https://github.com/Ulbora/GoAuth2/wiki/Client-Services)
 * #### [Grant Type](https://github.com/Ulbora/GoAuth2/wiki/Grant-Type-Services)
+* #### [Allowed URI](https://github.com/Ulbora/GoAuth2/wiki/Client-Allowed-URI-Services)
