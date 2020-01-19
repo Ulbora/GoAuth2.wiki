@@ -5,7 +5,13 @@
 ```
 Method: POST
 
-http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&grant_type=client_credentials
+URL -- http://localhost:3000/oauth/token
+
+Header ---  Content-Type: application/x-www-form-urlencoded
+Body 
+```
+client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&grant_type=client_credentials
+```
 ```
 2. Response (token)
 ```
