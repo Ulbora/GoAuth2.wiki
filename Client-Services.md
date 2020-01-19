@@ -132,3 +132,81 @@ Response:
 ```
 ---
 
+
+### Get All Clients
+```
+Method: GET
+
+URL: http://localhost:3000/rs/client/list
+
+```
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+
+Request Body Example:
+```
+{
+  "name": "admin"  
+}
+```
+
+Response:
+```
+[
+    {
+        "clientId": 10,
+        "secret": "",
+        "name": "admin",
+        "webSite": "http://www.goauth2.com",
+        "email": "sales@ulboralabs.com",
+        "enabled": true,
+        "paid": false,
+        "redirectUrls": null
+    }
+]
+```
+---
+
+
+
+### Search Clients by name
+```
+Method: POST
+
+URL: http://localhost:3000/rs/client/search
+
+```
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+
+Response:
+```
+[
+    {
+        "clientId": 10,
+        "secret": "",
+        "name": "admin",
+        "webSite": "http://www.goauth2.com",
+        "email": "sales@ulboralabs.com",
+        "enabled": true,
+        "paid": false,
+        "redirectUrls": null
+    }
+]
+```
+---
+
