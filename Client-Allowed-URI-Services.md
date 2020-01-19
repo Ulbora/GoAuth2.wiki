@@ -196,4 +196,33 @@ Response:
 ---
 
 
+### Delete Allowed URI
+```
+Method: DELETE
+
+URL: http://localhost:3000/rs/clientAllowedUri/delete/510
+
+510 = id
+
+```
+
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+
+Response:
+```
+{
+    "success": true
+}
+```
+
+
+
 
