@@ -63,3 +63,35 @@ Response:
 ---
 
 
+### Update Allowed URI (Super User only; allowed to update any URI)
+```
+Method: PUT
+
+URL: http://localhost:3000/rs/clientAllowedUriSuper/update
+```
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+Request Body Example:
+```
+{
+   "uri":"www.ulboralabs.com",
+   "clientId":616   
+}
+```
+Response:
+```
+{
+   "success": true
+}
+```
+---
+
+
+
