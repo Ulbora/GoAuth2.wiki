@@ -9,3 +9,4 @@
  * #### [Password](https://github.com/Ulbora/GoAuth2/wiki/Password-Grant)
 ### [REST Services](https://github.com/Ulbora/GoAuth2/wiki/REST-Services)
 * #### [Client Services](https://github.com/Ulbora/GoAuth2/wiki/Client-Services)
+* [Grant Type](https://github.com/Ulbora/GoAuth2/wiki/Grant-Type-Services)
