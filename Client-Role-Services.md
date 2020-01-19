@@ -108,9 +108,9 @@ Response:
 ```
 Method: DELETE
 
-URL: http://localhost:3000/rs/clientRole/delete/510
+URL: http://localhost:3000/rs/clientRole/delete/128
 
-510 = id
+128 = id
 
 ```
 
