@@ -150,13 +150,6 @@ userId = tester (when using Auth code, Implicit, or Password tokens)
 
 ```
 
-Request Body Example:
-```
-{
-  "name": "admin"  
-}
-```
-
 Response:
 ```
 [
@@ -174,8 +167,6 @@ Response:
 ```
 ---
 
-
-
 ### Search Clients by name
 ```
 Method: POST
@@ -191,6 +182,13 @@ Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 userId = tester (when using Auth code, Implicit, or Password tokens)
 
+```
+
+Request Body Example:
+```
+{
+  "name": "admin"  
+}
 ```
 
 Response:
