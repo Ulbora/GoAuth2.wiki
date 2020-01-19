@@ -41,3 +41,38 @@ Response:
 }
 ```
 ---
+
+
+### Update Client
+```
+Method: PUT
+
+URL: http://localhost:3000/rs/client/update
+```
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+Request Body Example:
+```
+{
+  "clientId": 510,
+  "name": "ulbora",
+  "webSite": "www.ulboralabs.com",
+  "email": "ulbora@ulbora.com",
+  "enabled": false
+}
+```
+Response:
+```
+{
+   "success": true
+}
+```
+---
+
