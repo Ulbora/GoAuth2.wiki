@@ -8,5 +8,5 @@
  * #### [Credentials](https://github.com/Ulbora/GoAuth2/wiki/Credentials-Grant)
  * #### [Password](https://github.com/Ulbora/GoAuth2/wiki/Password-Grant)
 ### [REST Services](https://github.com/Ulbora/GoAuth2/wiki/REST-Services)
-* #### [Client Services](https://github.com/Ulbora/GoAuth2/wiki/Client-Services)
+* #### [Client](https://github.com/Ulbora/GoAuth2/wiki/Client)
 * [Grant Type](https://github.com/Ulbora/GoAuth2/wiki/Grant-Type-Services)
