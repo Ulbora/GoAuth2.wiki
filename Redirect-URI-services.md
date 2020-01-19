@@ -78,7 +78,7 @@ Response:
 ---
 
 
-### Delete Allowed URI
+### Delete Redirect URI
 ```
 Method: DELETE
 
