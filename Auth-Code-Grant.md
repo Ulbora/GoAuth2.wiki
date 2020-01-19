@@ -19,7 +19,12 @@ https://www.google.com/?code=HRbMni0f2507ZkyFWlTUYhjN&state=xyz
 ```
 Method: POST
 
-http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&grant_type=authorization_code&code=HRbMni0f2507ZkyFWlTUYhjN&redirect_uri=http://www.google.com
+URL -- http://localhost:3000/oauth/token
+
+Header ---  Content-Type: application/x-www-form-urlencoded
+
+Body:
+client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&grant_type=authorization_code&code=HRbMni0f2507ZkyFWlTUYhjN&redirect_uri=http://www.google.com
 ```
 6. Response (token)
 ```
@@ -34,7 +39,12 @@ http://localhost:3000/oauth/token?client_id=10&client_secret=jhcy2YGrvgDsm4VRVtU
 ```
 Method: Post 
 
-http://localhost:3000/oauth/token?grant_type=refresh_token&client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJjb2RlIiwiYXVkIjoiR29BdXRoMi5jb20iLCJleHAiOjE1Nzk0MjIxNTMsImlhdCI6MTU3OTM4NjE1M30sInRva2VuVHlwZSI6InJlZnJlc2giLCJ1c2VySWQiOiJlaHFtciIsImNsaWVudElkIjoxMCwiZ3JhbnQiOiJjb2RlIn0.rE12HV9-2wXVerIQ4JU0U_60mt8_E6B0x15vOQaymaw
+URL -- http://localhost:3000/oauth/token
+
+Header ---  Content-Type: application/x-www-form-urlencoded
+
+Body:
+grant_type=refresh_token&client_id=10&client_secret=jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio&refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQYXlsb2FkIjp7ImlzcyI6IkdvQXV0aDIiLCJzdWIiOiJjb2RlIiwiYXVkIjoiR29BdXRoMi5jb20iLCJleHAiOjE1Nzk0MjIxNTMsImlhdCI6MTU3OTM4NjE1M30sInRva2VuVHlwZSI6InJlZnJlc2giLCJ1c2VySWQiOiJlaHFtciIsImNsaWVudElkIjoxMCwiZ3JhbnQiOiJjb2RlIn0.rE12HV9-2wXVerIQ4JU0U_60mt8_E6B0x15vOQaymaw
 ```
 8. Response (Refresh Token)
 ```
