@@ -76,3 +76,59 @@ Response:
 ```
 ---
 
+### Get Client
+```
+Method: GET
+
+URL: http://localhost:3000/rs/client/get/101
+
+101 = clientId
+
+```
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+
+```
+
+Response:
+```
+{
+    "clientId": 101,
+    "secret": "jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio",
+    "name": "testAccount",
+    "webSite": "http://www.goauth2.com",
+    "email": "sales@ulboralabs.com",
+    "enabled": true,
+    "paid": false,
+    "redirectUrls": [
+        {
+            "id": 829,
+            "uri": "http://localhost:8091/tokenHandler",
+            "clientId": 10
+        },
+        {
+            "id": 830,
+            "uri": "http://localhost:8090/admin/token",
+            "clientId": 10
+        },
+        {
+            "id": 831,
+            "uri": "http://localhost:8092/tokenImplicitHandler",
+            "clientId": 10
+        },
+        {
+            "id": 833,
+            "uri": "http://www.google.com",
+            "clientId": 10
+        }
+    ]
+}
+```
+---
+
