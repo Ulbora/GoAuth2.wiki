@@ -76,3 +76,33 @@ Response:
 ]
 ```
 ---
+
+
+### Delete Grant Type
+```
+Method: DELETE
+
+URL: http://localhost:3000/rs/clientGrantType/delete/510
+
+tester1 = user
+255 = clientId
+
+```
+
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+```
+
+Response:
+```
+{
+    "success": true
+}
+```
+
