@@ -8,6 +8,7 @@
  * #### [Credentials](https://github.com/Ulbora/GoAuth2/wiki/Credentials-Grant)
  * #### [Password](https://github.com/Ulbora/GoAuth2/wiki/Password-Grant)
 ### [REST Services](https://github.com/Ulbora/GoAuth2/wiki/REST-Services)
+* #### [Validate JWT Token](https://github.com/Ulbora/GoAuth2/wiki/Validate-Token-Service)
 * #### [Client](https://github.com/Ulbora/GoAuth2/wiki/Client-Services)
 * #### [Grant Type](https://github.com/Ulbora/GoAuth2/wiki/Grant-Type-Services)
 * #### [Allowed URI](https://github.com/Ulbora/GoAuth2/wiki/Client-Allowed-URI-Services)
