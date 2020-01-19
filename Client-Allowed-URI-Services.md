@@ -126,4 +126,33 @@ Response:
 ---
 
 
+### Get Allowed URI
+```
+Method: GET
+
+URL: http://localhost:3000/rs/clientAllowedUri/get/510
+
+510 = id
+
+```
+
+
+Request headers Example:
+```
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+userId = tester (when using Auth code, Implicit, or Password tokens)
+
+
+```
+
+Response:
+```
+{
+    "id": 510,
+    "uri": "someUri",
+    "clientId": 10
+}
+```
+---
 
