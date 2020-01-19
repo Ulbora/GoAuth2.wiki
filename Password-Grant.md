@@ -6,7 +6,12 @@
 ```
 Method: POST
 
-http://localhost:3000/oauth/token?grant_type=password&client_id=10&username=admin&password=admin
+URL -- http://localhost:3000/oauth/token
+
+Header ---  Content-Type: application/x-www-form-urlencoded
+
+Body:
+grant_type=password&client_id=10&username=admin&password=admin
 
 ```
 2. Response (token)
