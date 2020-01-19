@@ -15,7 +15,7 @@ http://localhost:3000/oauth/authorize?response_type=code&client_id=10&redirect_u
 ```
 https://www.google.com/?code=HRbMni0f2507ZkyFWlTUYhjN&state=xyz
 ```
-5. Get Token (using code returned in step 4)
+5. Get Token (Using code returned in step 4)
 ```
 Method: POST
 
