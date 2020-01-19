@@ -12,3 +12,4 @@
 * #### [Grant Type](https://github.com/Ulbora/GoAuth2/wiki/Grant-Type-Services)
 * #### [Allowed URI](https://github.com/Ulbora/GoAuth2/wiki/Client-Allowed-URI-Services)
 * #### [Redirect URI](https://github.com/Ulbora/GoAuth2/wiki/Redirect-URI-services)
+* #### [Client Role](https://github.com/Ulbora/GoAuth2/wiki/Client-Role-Services)
