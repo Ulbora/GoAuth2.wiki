@@ -1,6 +1,6 @@
 # About GoAuth2
 
-Current Version: **v0.0.2 Beta**
+Current Version: **v0.0.4 Beta**
 
 A complete standalone Oauth2 Server RFC 6749 implementation written in Golang and licensed under the GPL V3 license.
 
