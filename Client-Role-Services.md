@@ -62,7 +62,7 @@ Response:
 ```
 ---
 
-### Get Role List by Client
+### Get Client Role List by Client
 ```
 Method: GET
 
@@ -104,7 +104,7 @@ Response:
 ---
 
 
-### Delete Role
+### Delete Client Role
 ```
 Method: DELETE
 
