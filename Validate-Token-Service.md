@@ -1,5 +1,5 @@
 
-### Validate JWT Token
+### Validate JWT Token from inside microservices
 ```
 Method: POST
 
