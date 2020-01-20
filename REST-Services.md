@@ -1,4 +1,5 @@
 # GoAuth2 REST Services
+## Used to manager clients
 
 ### [Validate JWT Token](https://github.com/Ulbora/GoAuth2/wiki/Validate-Token-Service)
 ### [Client](https://github.com/Ulbora/GoAuth2/wiki/Client-Services)
