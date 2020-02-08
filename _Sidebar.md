@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Ulbora/GoAuth2/wiki)
 ### [About](https://github.com/Ulbora/GoAuth2/wiki/About)
 ### [Installation](https://github.com/Ulbora/GoAuth2/wiki/Installation)
+### [Administration](https://github.com/Ulbora/GoAuth2/wiki/Administration)
 ### [Cross Compile GoAuth2](https://github.com/Ulbora/GoAuth2/wiki/Cross-Compile-GoAuth2)
 ### [Grant Types](https://github.com/Ulbora/GoAuth2/wiki/Grant-Types)
  * #### [Auth Code](https://github.com/Ulbora/GoAuth2/wiki/Auth-Code-Grant)
