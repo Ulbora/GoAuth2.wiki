@@ -30,9 +30,9 @@ The default database for GoAuth2 is MySql.
 * LOGGING_KEY (key for access to log lever REST service)
   * when not set, defaults to: 45sdbb2345
 #### Token Parameters
-* ACCESS_TOKEN_KEY (key for access token)
+* ACCESS_TOKEN_KEY (secret key for access token)
   * when not set, defaults value in database table
-* REFRESH_TOKEN_KEY (key for refresh token)
+* REFRESH_TOKEN_KEY (secret key for refresh token)
   * when not set, defaults value in database table
 * TOKEN_ISSUER (token issuer)
   * when not set, defaults to: GoAuth2
