@@ -27,8 +27,17 @@ The default database for GoAuth2 is MySql.
 * AUTHENTICATION_SERVICE (Authentication server URL: default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
     * When not set, defaults to: http://localhost:3001/rs/user/login 
 #### Logging Level Access Key
-* LOGGING_KEY (key for access to log lever REST service
+* LOGGING_KEY (key for access to log lever REST service)
   * when not set, defaults to: 45sdbb2345
+#### Token Parameters
+* ACCESS_TOKEN_KEY (key for access token)
+  * when not set, defaults value in database table
+* REFRESH_TOKEN_KEY (key for refresh token)
+  * when not set, defaults value in database table
+* TOKEN_ISSUER (token issuer)
+  * when not set, defaults to: GoAuth2
+* TOKEN_AUDIENCE (token audience)
+  * when not set, defaults to: GoAuth2.com
 ---
 
 ### Start Authentication Service ([GoAuth2Users](https://github.com/Ulbora/GoAuth2Users/wiki))
