@@ -3,7 +3,7 @@
 ### [Installation](https://github.com/Ulbora/GoAuth2/wiki/Installation)
 ### [Cross Compile GoAuth2](https://github.com/Ulbora/GoAuth2/wiki/Cross-Compile-GoAuth2)
 ### [Administration](https://github.com/Ulbora/GoAuth2/wiki/Administration)
-### [Securing Rest Services With EJWTs](https://github.com/Ulbora/GoAuth2/wiki/Administration)
+### [Securing Rest Services With EJWTs](https://github.com/Ulbora/GoAuth2/wiki/Securing-Rest-Services-with-EJWT)
 ### [Grant Types](https://github.com/Ulbora/GoAuth2/wiki/Grant-Types)
  * #### [Auth Code](https://github.com/Ulbora/GoAuth2/wiki/Auth-Code-Grant)
  * #### [Implicit](https://github.com/Ulbora/GoAuth2/wiki/Implicit-Grant)
