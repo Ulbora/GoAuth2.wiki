@@ -10,6 +10,7 @@ A complete standalone Oauth2 Server RFC 6749 implementation written in Golang an
 * Uses MySql database (others possible)
 * Works with Any Authentication Service (default is [GoAuth2Users](https://github.com/Ulbora/GoAuth2Users))
 * Can be compiled to run on any platform 
+* Uses Enhanced JSON Web Tokens (EJWTs) to secure REST services
 
 
 
