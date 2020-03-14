@@ -4,7 +4,7 @@
 ### [Cross Compile GoAuth2](https://github.com/Ulbora/GoAuth2/wiki/Cross-Compile-GoAuth2)
 ### [Administration](https://github.com/Ulbora/GoAuth2/wiki/Administration)
  * #### [GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/GoAuth2-ui)
- * #### [Installation](https://github.com/Ulbora/GoAuth2/wiki/GoAuth2-ui-Installation)
+ * #### [Install GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/GoAuth2-ui-Installation)
  * #### [Run GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Run-GoAuth2-ui)
  * #### [Login GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Login-GoAuth2-ui)
  * #### [Search Clients GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Search-Clients)
