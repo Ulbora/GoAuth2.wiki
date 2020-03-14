@@ -9,6 +9,7 @@
  * #### [Login GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Login-GoAuth2-ui)
  * #### [Search Clients GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Search-Clients)
  * #### [Client List GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Client-List)
+ * #### [Client Info GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Client-List)
 ### [Securing Rest Services With EJWTs](https://github.com/Ulbora/GoAuth2/wiki/Securing-Rest-Services-with-EJWT)
 ### [Grant Types](https://github.com/Ulbora/GoAuth2/wiki/Grant-Types)
  * #### [Auth Code](https://github.com/Ulbora/GoAuth2/wiki/Auth-Code-Grant)
