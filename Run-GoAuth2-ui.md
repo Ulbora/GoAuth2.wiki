@@ -3,5 +3,5 @@
 2. Launch browser on: http://localhost:8091/
 3. Click Login
 
-![](https://github.com/Ulbora/GoAuth2-ui/tree/master/images/index.png)
+![](https://github.com/Ulbora/GoAuth2-ui/blob/master/images/index.png)
 
