@@ -1,0 +1,23 @@
+# Installing GoAuth2-ui
+
+### Compile GoAuth2
+1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2-ui/wiki/Cross-Compile-GoAuth2-ui)
+2. Copy the following to where you want to run GoAuth2-ui
+   * main file
+   * static folder
+
+---
+### Set Environment Variables
+* AUTH_CLIENT_ID (Management Client ID)
+   * when not set, defaults to: 10
+* AUTH_CLIENT_SECRET (Management Client Secret)
+   * when not set, defaults to secret in database sql: jhcy2YGrvgDsm4VRVtUESiI96K65gQeXcA2TQCJYZW0J1cYLio
+* GOAUTH2_HOST (GoAuth2 URL)
+   * when not set, defaults to: http://localhost:3000
+* USER_HOST (User Proxy URL)
+   * when not set, defaults to: http://localhost:3001
+* SCHEME_DEFAULT (Default Scheme in none is found)
+   * when not set, defaults to: http://
+* PORT (Default port for web application)
+   * when not set, defaults to: 8091
+
