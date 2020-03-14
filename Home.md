@@ -10,6 +10,9 @@ GoAuth2 is a complete standalone Oauth2 Server written in Golang and licensed un
 
 [REST Services Used for Management](https://github.com/Ulbora/GoAuth2/wiki/REST-Services)
 
+[Admin with GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Administration)
+
+
 
 
 
