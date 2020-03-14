@@ -5,6 +5,7 @@
 ### [Administration](https://github.com/Ulbora/GoAuth2/wiki/Administration)
  * #### [GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/GoAuth2-ui)
  * #### [Installation](https://github.com/Ulbora/GoAuth2/wiki/GoAuth2-ui-Installation)
+ * #### [Run GoAuth2-ui](https://github.com/Ulbora/GoAuth2/wiki/Run-GoAuth2-ui)
 ### [Securing Rest Services With EJWTs](https://github.com/Ulbora/GoAuth2/wiki/Securing-Rest-Services-with-EJWT)
 ### [Grant Types](https://github.com/Ulbora/GoAuth2/wiki/Grant-Types)
  * #### [Auth Code](https://github.com/Ulbora/GoAuth2/wiki/Auth-Code-Grant)
