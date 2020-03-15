@@ -20,6 +20,8 @@
    * when not set, defaults to: http://
 * PORT (Default port for web application)
    * when not set, defaults to: 8091
+* LOGGING_KEY (key for access to log lever REST service)
+  * when not set, defaults to: 45sdbb2345
 ---
 ### Run GoAuth2-ui
 1. Run ./main to start GoAuth2-ui on port 8091 by default
