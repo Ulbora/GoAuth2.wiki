@@ -51,6 +51,9 @@ docker pull ulboralabs/goauth2
     * Username = admin
     * Password = admin
 ---
-### Run GoAuth2
+### Run GoAuth2 (not Docker)
 1. Run ./start.sh to start GoAuth2 on a Linux platform
    * On other platforms, copy the content of start.sh and modify it for your platform
+
+### Docker Installation
+   * On Docker, ./start will automatically run
