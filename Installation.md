@@ -10,6 +10,7 @@ If you want to run GoAuth2 on Docker:
 ```
 docker pull ulboralabs/goauth2
 ```
+Or
 
 ### Compile GoAuth2
 1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2/wiki/Cross-Compile-GoAuth2)
