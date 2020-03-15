@@ -1,5 +1,13 @@
 # Installing GoAuth2-ui
 
+### Docker Installation
+If you would like to run on Docker:
+
+```
+docker pull ulboralabs/goauth2-ui
+```
+## OR
+
 ### Compile GoAuth2-ui
 1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2-ui/wiki/Cross-Compile-GoAuth2-ui)
 2. Copy the following to where you want to run GoAuth2-ui
@@ -26,5 +34,10 @@
 ### Run GoAuth2-ui
 1. Run ./main to start GoAuth2-ui on port 8091 by default
 2. Launch browser on: http://localhost:8091/
+
+## OR
+1. On Docker, ./main runs automatically
+2. Launch browser on: http://installURL:8091/
+
 
 
