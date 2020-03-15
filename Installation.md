@@ -5,7 +5,7 @@ The default database for GoAuth2 is MySql.
 1. Download the go_auth2.sql file [here](https://github.com/Ulbora/GoAuth2/tree/master/scripts/mysql)
 2. Run the go_auth2.sql file on a MySql Server
 ---
-### Docker
+### Docker Installation
 If you want to run GoAuth2 on Docker:
 ```
 docker pull ulboralabs/goauth2
