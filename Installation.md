@@ -55,6 +55,7 @@ Or
 ### Run GoAuth2 (not Docker)
 1. Run ./start.sh to start GoAuth2 on a Linux platform
    * On other platforms, copy the content of start.sh and modify it for your platform
+
 Or
 
 ### Docker Installation
